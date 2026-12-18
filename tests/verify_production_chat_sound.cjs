@@ -9,8 +9,8 @@ const { CHROME_PATH } = require('./env.cjs');
   });
 
   console.log('================================================================');
-  console.log('  STUDYVERSE — LIVE PRODUCTION VERIFICATION (GITHUB PAGES)     ');
-  console.log('  Target: https://lucky-pluton.github.io/studyverse/            ');
+  console.log('  SAHEJ-SHALA — LIVE PRODUCTION VERIFICATION (VERCEL)          ');
+  console.log('  Target: https://sahej-shala.vercel.app/                      ');
   console.log('================================================================\n');
 
   let prodPassed = true;
@@ -96,8 +96,8 @@ const { CHROME_PATH } = require('./env.cjs');
 
     console.log('Navigating User A and User B to Live Production URL...');
     await Promise.all([
-      pageA.goto('https://lucky-pluton.github.io/studyverse/', { waitUntil: 'networkidle0' }),
-      pageB.goto('https://lucky-pluton.github.io/studyverse/', { waitUntil: 'networkidle0' })
+      pageA.goto('https://sahej-shala.vercel.app/', { waitUntil: 'networkidle0' }),
+      pageB.goto('https://sahej-shala.vercel.app/', { waitUntil: 'networkidle0' })
     ]);
 
     console.log('Console Page Errors on Load:');

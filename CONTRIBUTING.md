@@ -12,7 +12,7 @@ Studyverse is an ambient, tranquil virtual campus simulation designed around qui
 - **No Direct Write Access:** Outside contributors, students, and collaborators do not have direct push or write access to the repository or its `main` branch.
 - **Fork-and-Pull-Request:** All contributions—whether feature enhancements, architectural refinements, documentation updates, or bug fixes—must be submitted through a personal fork and a Pull Request.
 - **Review & Approval:** Every Pull Request is reviewed by the maintainer. Only pull requests that receive explicit maintainer approval and pass automated build checks are merged into `main`.
-- **Production Deployment:** Merging an approved Pull Request into `main` automatically triggers deployment to the live GitHub Pages site ([https://lucky-pluton.github.io/studyverse/](https://lucky-pluton.github.io/studyverse/)). Contributors cannot deploy directly to production.
+- **Production Deployment:** Merging an approved Pull Request into `main` triggers deployment to the live site ([https://sahej-shala.vercel.app/](https://sahej-shala.vercel.app/)). Contributors cannot deploy directly to production.
 
 ---
 

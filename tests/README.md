@@ -54,6 +54,6 @@ These were written for earlier versions of the interface. Run against today's ap
 
 Other scripts:
 
-- `verify_production_chat_sound.cjs` checks the live site (`lucky-pluton.github.io/studyverse`), not your local build.
+- `verify_production_chat_sound.cjs` checks the live site (`sahej-shala.vercel.app`), not your local build.
 - `test_3d_responsive.cjs` only saves screenshots for a person to look at.
 - `inspect_*.cjs` capture the reference 3D maps used while building the 3D campus. They're not tests.

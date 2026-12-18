@@ -4,5 +4,5 @@ contact_links:
     url: https://github.com/lucky-pluton/studyverse/blob/main/CONTRIBUTING.md
     about: Read our guide on how to contribute improvements through the fork-and-pull-request workflow.
   - name: Live Campus Experience
-    url: https://lucky-pluton.github.io/studyverse/
-    about: Visit the live virtual campus deployment on GitHub Pages.
+    url: https://sahej-shala.vercel.app/
+    about: Visit the live virtual campus deployment on Vercel.

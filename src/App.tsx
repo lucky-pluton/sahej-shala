@@ -93,7 +93,7 @@ export function App() {
       } else if (isDemo) {
         const demoUser: StudentPresence = {
           sessionId: `demo-${Date.now()}`,
-          name: 'Disha',
+          name: 'Student',
           gender: 'female',
           avatarId: 'f-maya',
           avatarConfig: {

@@ -1,10 +1,10 @@
 # 🏛️ SAHEJ-SHALA — IIT Madras Virtual Campus
 
 [![Deploy to GitHub Pages](https://github.com/lucky-pluton/studyverse/actions/workflows/deploy.yml/badge.svg)](https://github.com/lucky-pluton/studyverse/actions/workflows/deploy.yml)
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-2ea44f?style=flat&logo=github)](https://lucky-pluton.github.io/studyverse/)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-2ea44f?style=flat&logo=vercel)](https://sahej-shala.vercel.app/)
 
-> **Live Shareable Link**: [https://lucky-pluton.github.io/studyverse/](https://lucky-pluton.github.io/studyverse/)  
-> **Direct Campus Preview (Demo Mode)**: [https://lucky-pluton.github.io/studyverse/?demo=true](https://lucky-pluton.github.io/studyverse/?demo=true)
+> **Live Shareable Link**: [https://sahej-shala.vercel.app/](https://sahej-shala.vercel.app/)  
+> **Direct Campus Preview (Demo Mode)**: [https://sahej-shala.vercel.app/?demo=true](https://sahej-shala.vercel.app/?demo=true)
 
 ---
 
@@ -221,8 +221,8 @@ The Studyverse tech stack is segregated into distinct, modular layers:
   * Spec-Driven Development (SDD) schema and requirement validation.
 
 ### 7. 🚀 Hosting & CI/CD
-* **GitHub Pages**:
-  * Static production deployment at [https://lucky-pluton.github.io/studyverse/](https://lucky-pluton.github.io/studyverse/).
+* **Vercel**:
+  * Static production deployment at [https://sahej-shala.vercel.app/](https://sahej-shala.vercel.app/).
 * **GitHub Actions (`.github/workflows/deploy.yml`)**:
   * Automated type-checking (`tsc -b`), production bundling (`vite build`), and GitHub Pages deployment on push to `main`.
 
